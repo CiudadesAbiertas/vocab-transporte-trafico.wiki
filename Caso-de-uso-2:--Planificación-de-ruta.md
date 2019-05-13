@@ -1,5 +1,3 @@
-# Caso de uso 2: Planificación de ruta
-
 ### Descripción
 Planificar las actividades que una persona llevará a cabo en un día es una tarea importantísima a la hora de gestionar adecuadamente el tiempo que invertirá a cada una de ellas. En este sentido, planificar el recorrido para movilizarse de un sitio a otro es fundamental a la hora de encajar esta actividad con la ejecución del resto de actividades. En este caso de uso se expone la situación que tiene que atravesar un ciudadano cuando tiene que elegir la ruta que mejor le convenga para llegar a tiempo a una reunión de trabajo.  
 
