@@ -2,7 +2,7 @@ En esta sección se recopilan las Historias de Usuario generadas a partir de los
 
 Id | Caso de Uso | Historia de Usuario
 -- | :------------: | --
-HU1 | 1 | Como Ayuntamiento necesito conocer cuáles son las mediciones tomadas por los dispositivos de control de tráfico desplegados en la ciudad para contar con información en tiempo real acerca del estado de la circulación en determinado periodo de tiempo.
+HU1 | 1 | Como Ayuntamiento necesito conocer cuáles son las mediciones tomadas por los dispositivos de control de tráfico desplegados en la ciudad para contar con información en tiempo real acerca del estado de la circulación.
 HU2 | 1 | Como Ayuntamiento me interesa saber si las mediciones detectadas por los dispositivos de control de tráfico han llegado a cierto umbral que me permite catalogar que se ha producido, o está por producirse, una congestión para tomar las acciones necesarias para reducir esta incidencia como por ejemplo realizar una gestión inteligente de los semáforos cercanos. 
 HU3 | 1 | Como Ayuntamiento me interesa saber el histórico de las mediciones de los dispositivos de control de tráfico para ser capaz de predecir un posible escenario de congestión de tráfico en determinado periodo de tiempo.
 HU4 | 2 | Como ciudadano necesito contar con una aplicación que me permita gestionar la ruta que tomaré para llegar a tiempo a cierto lugar y por lo tanto decidir si usar mi vehículo, un coche de alquiler, o usar directamente el transporte público. 
